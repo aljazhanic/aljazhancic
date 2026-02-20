@@ -23,7 +23,7 @@ loginForm.addEventListener('submit', function(e) {
         localStorage.setItem('currentUser', JSON.stringify(user));
         showSuccess('Uspešno ste se vpisali!');
         setTimeout(() => {
-        window.location.href = 'Car_Wash.html';
+        window.location.href = 'index.html';
     }, 1200);
 }   else {
         showError('Nepravilno uporabniško ime ali geslo!');
@@ -46,4 +46,5 @@ function showSuccess(message) {
     errorMessage.style.color = '#155724';
     errorMessage.style.borderColor = '#c3e6cb';
     errorMessage.style.display = 'block';
+
 }
