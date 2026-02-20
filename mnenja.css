@@ -1,0 +1,370 @@
+
+* {
+    box-sizing: border-box; 
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: system-ui, sans-serif;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%;
+    padding: 13px 4%; 
+    background-color: rgb(143, 204, 255);
+    min-height: 80px;
+}
+
+
+.logo img {
+    width: 120px;
+    margin-top: -5px;
+    height: auto;
+    transition: filter 0.3s ease;
+    display: block;
+}
+
+.nav-center, .nav-right {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 15px; 
+}
+
+.nav-center li a, .nav-right li a {
+    text-decoration: none;
+    color: #696969;
+    font-weight: 500;
+    padding: 8px 15px;
+    font-size: 17px;
+    border: 2px solid transparent; 
+    border-radius: 100px;         
+    transition: all 0.1s ease-in-out;
+    display: inline-block;
+    white-space: nowrap; 
+}
+
+.nav-center li a:hover, .nav-right li a:hover {
+    color: #1c6cff;
+    text-shadow: 0 0 4px #38bdf8;
+    background-color: rgba(58, 58, 58, 0.075); 
+}
+
+.nav-right {
+    display: flex;
+    align-items: center; 
+    justify-content: flex-end; 
+    gap: 10px;
+    
+}
+
+.nav-center{
+    margin-left: 5%;
+}
+
+.logo, .nav-center, .nav-right {
+    flex: 1;
+    display: flex;
+}
+
+
+.user-icon {
+    display: flex; 
+    align-items: center;
+    position: relative; 
+    cursor: pointer;
+}
+
+.user-icon img {
+    width: 85px; 
+    height: 85px;
+    border-radius: 50%; 
+    object-fit: cover;
+}
+
+
+.user-icon .tooltip {
+    visibility: hidden;
+    background-color: #254574bb;
+    color: #fff;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 6px;
+    position: absolute;
+    top: 110%; 
+    left: 50%;
+    transform: translateX(-50%); 
+    white-space: nowrap;
+    font-size: 14px;
+    z-index: 100;
+}
+
+.user-icon:hover .tooltip {
+    visibility: visible;
+}
+
+.user-icon:hover .tooltip {
+    visibility: visible;
+}
+
+.user-icon::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    height: 20px; 
+    display: none;
+    display: block;
+}
+
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 20px 2%;
+    }
+    .nav-center, .nav-right {
+        gap: 5px;
+    }
+    .nav-center li a {
+        padding: 8px 10px;
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column; 
+        gap: 20px;
+        padding: 20px 0;
+    }
+
+    .nav-center, .nav-right {
+        flex-wrap: wrap; 
+        justify-content: center;
+    }
+    
+    .logo img {
+        margin: 0 auto; 
+    }
+}
+
+
+.Mnenja-drugih{
+   position: relative;
+   margin-left: 575px;
+   margin-top: 45px;
+   
+   
+}
+
+.Mnenja-drugih h1{
+   font-size: 50px;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   margin-left: 80px;
+}
+
+#Tina::before {
+  content: "";
+  display: block;
+  height: 80px;      
+  margin-top: -80px;  
+  visibility: hidden; 
+}
+
+.Mnenja-drugih h2{
+    padding-top: 2px;
+}
+
+.highlight {
+  color: #0270ff; 
+  font-weight: bold; 
+}
+
+.Zadovoljni  {
+  position: relative;
+  margin-left: 208px;
+  margin-top: 17px;
+  height: 55px;
+  width: 340px;
+  border-radius: 30px;
+  background-color: #70b5ff;  
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  border: none;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 18px;
+}
+
+.Zadovoljni:hover{
+    background-color: #4a9eff; 
+    filter: brightness(1); 
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.144);
+}
+
+.Marko img {
+  width: 400px;   
+  height: auto;  
+  margin-left: 175px; 
+  margin-top: 125px;
+  border-radius: 15px;
+
+ 
+  transition: filter 0.3s ease;
+}
+
+.Marko img:hover {
+  filter: brightness(0.94);
+  
+}
+
+.Rok img {
+  width: 400px;   
+  height: auto;  
+  margin-left: 175px; 
+  margin-top: 130px;
+  border-radius: 15px;
+
+  margin-bottom: 50px;
+
+ 
+  transition: filter 0.3s ease;
+}
+
+.Rok img:hover {
+  filter: brightness(0.94);
+  
+}
+
+.Vidite-zdaj{
+    position: relative;
+    margin-left: 460px;
+    margin-top: 280px;
+    font-size: 29px;
+    color: hsl(0, 0%, 100%);
+    
+
+}
+
+.highlight3{
+    color: hsl(204, 100%, 69%);
+
+}
+
+.Bodite-naslednji{
+    position: relative;
+    margin-left: 690px;
+    margin-top: 76px;
+    font-size: 25px;
+    color:hsl(0, 0%, 100%);
+   
+    
+}
+
+.highlight4{
+    color: hsl(204, 100%, 69%);
+
+}
+   
+.Washed {
+    width: 100%;       
+    overflow: hidden; 
+     
+}
+
+.Washed img {
+   position: absolute;
+   bottom: 250px; 
+   top: 1390px;
+   left: 0;          
+   width: 2000px;
+        
+   height: 680px; 
+   filter: blur(3px) grayscale(100%) brightness(65%);; 
+   object-fit: cover;
+   object-position: center bottom; 
+   z-index: -1; 
+}
+
+.Naroči {
+    position: relative;    
+    margin-top: 65px;    
+    margin-left: 847px;
+    border-radius: 15px;
+    font-size: 20px;
+    padding: 10px 20px;  
+    height: 55px;
+    width: 190px; 
+    background-color: #70b5ff;  
+    color: white;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.Naroči:hover {
+    background-color: #4a9eff; 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); 
+}
+
+.Naroči:active {
+     
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-color: #3588e6;
+}
+
+.vodoravni-footer {
+    background-color: #1a1a1a;
+    color: white;
+    padding: 30px 10px;
+    margin-top: 150px;
+    border-top: 5px solid #70b5ff; 
+    text-align: center;
+}
+
+.footer-vsebina {
+    display: flex;
+    justify-content: space-around; 
+    flex-wrap: wrap;               
+    max-width: 1200px;
+    margin: 0 auto 20px auto;
+}
+
+.footer-sekcija {
+    flex: 1;                       
+    min-width: 250px;              
+    margin: 10px 0;
+}
+
+.footer-sekcija strong {
+    color: #70b5ff;
+    display: block;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.footer-sekcija p {
+    margin: 0;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.copy {
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #333;
+    padding-top: 15px;
+}
